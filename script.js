@@ -1,4 +1,4 @@
-const scriptURL = 'https://script.google.com/macros/s/AKfycbx1Pbb0whEdIM7uZhauPIdjQS5SYBQR4IqPO5xFnSHCcjCI-N_3xA3WeCK1hykoDm_v/exec';
+const scriptURL = 'https://script.google.com/macros/s/AKfycbx8FgevG1ZB84vmwlrV64v8ycRP_1pKqNWy0kyEql-BSAJz12GjMV0zy1YdkU79o_kA/exec';
 const form = document.getElementById('complaintForm');
 const btn = document.getElementById('submitBtn');
 const msg = document.getElementById('statusMessage');
